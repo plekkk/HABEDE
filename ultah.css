@@ -1,0 +1,215 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+
+    /* FOTO BACKGROUND */
+    background-image: url("bg_login.jpg.jpeg");
+    background-size: cover;         /* foto memenuhi layar */
+    background-position: center;    /* fokus ke tengah */
+    background-repeat: no-repeat;   /* tidak berulang */
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f8f8f8;
+}
+
+
+.center {
+    text-align: center;
+}
+
+#slide2 video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+#login-container input {
+    padding: 10px;
+    width: 200px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin-top: 10px;
+}
+
+
+#slide3 {
+    display: none;
+}
+
+#slide3 {
+    position: relative;
+    background-image: url("foto.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Lapisan gelap transparan */
+#slide3::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* semakin besar nilai 0.4 semakin gelap */
+    backdrop-filter: blur(2px); /* bikin background sedikit blur */
+    z-index: 0;
+}
+
+/* Agar teks di atas overlay */
+#slide3 * {
+    position: relative;
+    z-index: 1;
+}
+
+#login-container button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #ff4d6d;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#login-container button:hover {
+    background: #ff1e4d;
+}
+
+#error-msg {
+    margin-top: 10px;
+    color: rgb(208, 255, 0);
+}
+
+.hidden { display: none; }
+.active { display: block; }
+
+.slide {
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.next {
+    margin-top: 15px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* Slide 4 area */
+.special-slide {
+    position: relative;
+    background: #000000aa; /* gelap elegan */
+}
+
+/* Area slide */
+.special-slide {
+    position: relative;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* Container slide */
+/* FULL SCREEN SLIDER */
+/* FULL SCREEN SLIDER */
+#slide4 {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* container */
+.slider-container {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* track otomatis sepanjang isi */
+.slider-track {
+    display: inline-flex;
+    white-space: nowrap;
+    animation: slidePhotos 40s linear infinite;
+}
+
+/* gambar full height */
+.slider-track img {
+    height: 100vh;
+    width: auto;
+    flex-shrink: 0;
+}
+
+/* animasi geser */
+@keyframes slidePhotos {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* tulisan */
+.thank-full {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 90px;
+    font-weight: 900;
+    color: white;
+    text-shadow: 0 0 25px black;
+    z-index: 10;
+}
+
+#slide2 {
+    position: fixed;
+    inset: 0;
+    background: black;
+}
+
+#slide2 iframe {
+    width: 100vw;
+    height: 100vh;
+    border: none;
+    display: block;
+}
+
+/* ===== FIX YOUTUBE SLIDE ===== */
+
+#slide-container {
+    width: 100vw;
+    height: 100vh;
+}
+
+#slide2 {
+    position: fixed;
+    inset: 0;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#slide2 iframe {
+    width: 100vw;
+    height: 100vh;
+    border: none;
+}
